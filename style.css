@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: tahoma;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+form {
+  width: 350px;
+}
+
+fieldset {
+  border: 2px solid #4caf50;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+legend h1 {
+  color: #4caf50;
+  font-size: 22px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="submit"] {
+  background: #4caf50;
+  color: white;
+}
+
+input[type="reset"] {
+  background: #f44336;
+  color: white;
+}
+
+input[type="submit"]:hover {
+  background: #43a047;
+}
+
+input[type="reset"]:hover {
+  background: #d32f2f;
+}
